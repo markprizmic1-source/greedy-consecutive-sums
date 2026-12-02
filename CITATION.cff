@@ -5,6 +5,7 @@ title: "Uniform bounds for greedy sequences avoiding consecutive sums"
 authors:
   - family-names: "Prizmic"
     given-names: "Mark Vladimir"
+license: MIT
 version: "0.1.0"
 date-released: 2026-11-27
 abstract: >-
